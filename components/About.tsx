@@ -59,7 +59,7 @@ export default function About() {
           >
             <div 
               className="w-full h-full bg-cover bg-center"
-              style={{ backgroundImage: "url('/sequence/ezgif-frame-080.jpg')" }}
+              style={{ backgroundImage: "url('/sequence/ezgif-frame-145.jpg')" }}
             />
             <div className="absolute inset-0 bg-black/30"></div>
           </motion.div>
